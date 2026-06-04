@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi, I'm Madhumitha Gelli 👋
 
-<!--
-**madhumithagelli-gif/madhumithagelli-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student
 
-Here are some ideas to get you started:
+💻 Passionate about Software Development, Problem Solving, and Building Real-World Projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tech Stack
+
+### Programming Languages
+- C++
+- Python
+- JavaScript
+
+### Frontend
+- HTML
+- CSS
+- React
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+## 📚 Currently Learning
+- Data Structures & Algorithms
+- Backend Development
+- Open Source Contributions
+
+## 🏆 LeetCode Progress
+- 39+ Problems Solved
+- Easy, Medium and Hard Problems
+
+## 🚀 Projects
+- FutureMe
+- ExpertBook
+- Weather App
+- Movie Search App
+- ai-stack-optimizer
+
+## 🌱 Goals
+- Become a Strong Full Stack Developer
+- Improve DSA Skills
+- Contribute to Open Source
+- Secure a Good Internship
+
+## 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/madhu-mitha-yadav/
+
+---
+⭐ Always Learning, Building and Improving
